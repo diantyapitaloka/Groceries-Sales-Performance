@@ -191,7 +191,7 @@ ORDER BY avg_price_per_unit DESC
 
 
 Summary :
-The product category with the highest average price per unit is Grain — surprising for a staple often seen as inexpensive. Meanwhile, Shell Fish, typically considered a luxury item, has the lowest average price per unit. 
+The product category with the highest average price per unit is Grain — surprising for a staple often seen as inexpensive. Meanwhile, for Shell Fish, typically considered a luxury item, has the lowest average price per unit. 
 
 
 
